@@ -2,6 +2,10 @@
 
 Your year with Claude as swipeable story cards, ready for Instagram. Claude builds it for you in a chat, in about 5 minutes. Nothing to install, works on Windows and Mac.
 
+![Six example story cards: summary, highlight, replies, turbo month, tokens, night owl](examples/preview.png)
+
+*Example with demo data. Each card is saved as a 1080 × 1920 story image, see the [examples](examples) folder.*
+
 ## 1. Get your chat history
 
 On [claude.ai](https://claude.ai) (in your browser or the Claude desktop app, not the phone app):

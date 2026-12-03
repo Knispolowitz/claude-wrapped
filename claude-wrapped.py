@@ -256,7 +256,7 @@ cards.push(`<section class="card" style="background:var(--ink)">
   <div class="rise"><div class="hours">${S.hours.map((n,h)=>`<i class="${h===peak||h===(peak+23)%24||h===(peak+1)%24?'n':''}" style="height:${Math.max(n/Math.max(...S.hours,1)*100,2)}%"></i>`).join('')}</div>
   <div class="axis"><span>12am</span><span>6am</span><span>12pm</span><span>6pm</span><span>11pm</span></div></div>
   <p class="rise small">Your strongest day is ${esc(S.top_weekday)}. On ${esc(S.quiet_weekday)}s you're off duty.</p>
-  <p class="rise small">Make your own: #ClaudeWrapped</p></section>`);
+  <p class="rise" style="margin-top:6px;padding-top:12px;border-top:2px solid #ffffff33">Make your own Wrapped:<br><b style="color:var(--lime);white-space:nowrap">github.com/Knispolowitz/</b><br><b style="color:var(--lime)">claude-wrapped</b></p></section>`);
 
 const deck = document.getElementById('deck');
 deck.innerHTML = cards.join('');
