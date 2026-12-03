@@ -4,18 +4,18 @@
 Meant to be run by Claude inside a chat (see README), but works anywhere
 with Python 3.9+:
 
-    python3 claude-wrapped.py export.zip --name Max --year 2026
+    python3 claude-wrapped.py export.zip --name Alex --year 2026
 
 Writes my-claude-wrapped.html. An optional wrapped_config.json in the same
 folder adds your own highlights, for example:
 
-    {"name": "Max",
-     "extra_stats": [{"value": "82,000", "label": "lines of code"},
-                     {"value": "11", "label": "products"}],
+    {"name": "Alex",
+     "extra_stats": [{"value": "3", "label": "side projects"},
+                     {"value": "40+", "label": "recipes tested"}],
      "highlight": {"kicker": "Your year in one sentence:",
-                   "title": "You invented 11 products.",
-                   "chips": ["AudioBrain", "Particles"],
-                   "text": "Plugins and tools, built with Claude."}}
+                   "title": "You shipped 3 side projects.",
+                   "chips": ["Recipe app", "Budget tracker"],
+                   "text": "From first idea to live, built with Claude."}}
 
 extra_stats: up to two numbers for the summary card. highlight: an extra
 card after the summary; leave it out if there is nothing to show. The page has a button that saves every card as a 1080x1920

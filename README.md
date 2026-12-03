@@ -24,7 +24,7 @@ Open a **new chat** on claude.ai, attach both files (your export `.zip` and `cla
 
 ```
 Make my Claude Wrapped. I attached my Claude data export and claude-wrapped.py.
-1. Ask me my first name and what I'm proud of this year (up to two numbers and one highlight, e.g. "11 products invented").
+1. Ask me my first name and what I'm proud of this year (up to two numbers and one highlight, e.g. "3 side projects shipped").
 2. Put my answers in wrapped_config.json, in the format described at the top of claude-wrapped.py.
 3. Run: python3 claude-wrapped.py <my export file> --year 2026
 4. Show me my-claude-wrapped.html as an artifact so I can swipe through it.
